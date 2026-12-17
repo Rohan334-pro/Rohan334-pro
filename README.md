@@ -30,5 +30,3 @@
 | [Turkyfy](https://github.com/Rohan334-pro/Turkyfy) | Decentralized image labeling: users upload to AWS S3 via wallet login, workers earn per label | Next.js, Solana, AWS S3, PostgreSQL |
 
 ---
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Rohan334-pro&show_icons=true&hide_border=true&count_private=true)
