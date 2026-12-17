@@ -26,7 +26,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [restaurant-table-booking](https://github.com/Rohan334-pro/restaurant-table-booking) | Booking system: pick date, time slot and guests; booked tables are hidden from others for that slot | Django, Python |
-| ERES (repo: [medical](https://github.com/Rohan334-pro/medical)) | Decentralized health records with Admin, Doctor and Patient portals, plus a Python skin-cancer detection model (93% accuracy on 10,108 labeled images) | React/Next.js, Solidity, Python |
-| [Turkyfy](https://github.com/Rohan334-pro/Turkyfy) | Decentralized image labeling: users upload to AWS S3 via wallet login, workers earn per label | Next.js, Solana, AWS S3, PostgreSQL |
+| [ERES](https://github.com/Rohan334-pro/ERES-health-records) | Decentralized health records with Admin, Doctor and Patient portals, plus a Python skin-cancer detection model (93% accuracy on 10,108 labeled images) | React/Next.js, Solidity, Python |
+| Turkyfy (code private) | Decentralized image labeling: users upload to AWS S3 via wallet login, workers earn per label | Next.js, Solana, AWS S3, PostgreSQL |
 
 ---
